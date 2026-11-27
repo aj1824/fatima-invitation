@@ -17,7 +17,8 @@
   let W = 0, H = 0, parts = [], ambient = 0, ambientUntil = 0, running = false;
 
   function resize() {
-    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    // petals and gold dust are soft shapes, so 1× resolution looks the same and redraws far fewer pixels each frame
+    const dpr = 1;
     W = innerWidth; H = innerHeight;
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);

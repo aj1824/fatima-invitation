@@ -37,7 +37,7 @@
       at(T.glow, () => { add('glow'); const [x, y] = centre('.vc-base .v-names'); I.fx.glints(x, y, 40, 2.6); });
       at(T.leave, () => {
         add('leave'); document.body.classList.remove('locked'); window.scrollTo(0, 0);
-        I.fx.shower(26); I.fx.ambient(7, 20);
+        I.fx.shower(18); I.fx.ambient(5, 10);
       });
       at(T.done, () => { intro.remove(); onDone && onDone(); });
     }

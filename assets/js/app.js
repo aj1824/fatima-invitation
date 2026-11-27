@@ -52,7 +52,7 @@
   C.goldSeal(I.$$('[data-seal]'));
   C.motes();
   C.bokeh();
-  C.sparkles(I.$('#sparkles'), 18);
+  C.sparkles(I.$('#sparkles'), 8);
   C.carousel(I.$('#events'), { art: ART });
   C.venues(I.$('[data-venues]'));
   C.countdown(I.$('[data-countdown]'));
@@ -75,7 +75,7 @@
   I.reveal();
   I.progress();
   I.motion.init();
-  I.once(I.$('#closing'), () => { I.fx.shower(24); setTimeout(() => I.fx.glints(innerWidth / 2, innerHeight * 0.45, 40, 2), 1200); }, 0.4);
+  I.once(I.$('#closing'), () => { I.fx.shower(18); setTimeout(() => I.fx.glints(innerWidth / 2, innerHeight * 0.45, 30, 2), 1200); }, 0.4);
   I.once(I.$('#events'), () => I.$('#events').classList.add('drawn'), 0.3);
   I.once(I.$('#closing .vellum'), () => I.$('#closing .vellum').classList.add('drawn'), 0.3);
   const scrollHint = C.scrollHint();

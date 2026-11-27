@@ -71,7 +71,7 @@
       scan(root);
       if (I.lite) return;
       addEventListener('mousemove', e => input(e.clientX / innerWidth * 2 - 1, e.clientY / innerHeight * 2 - 1), { passive: true });
-      addEventListener('touchmove', e => { const p = e.touches[0]; if (p) input((p.clientX / innerWidth * 2 - 1) * 0.7, (p.clientY / innerHeight * 2 - 1) * 0.5); }, { passive: true });
+      // (no touchmove input: on phones a finger-move is a scroll, and re-tilting cards while scrolling causes jank)
       addEventListener('deviceorientation', e => { if (e.gamma != null) input(e.gamma / 25, (e.beta - 45) / 25); });
       addEventListener('scroll', onScroll, { passive: true });
       document.addEventListener('visibilitychange', kick);

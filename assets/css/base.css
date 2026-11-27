@@ -22,8 +22,8 @@ a{color:inherit}
 img{display:block}
 .sprite{position:absolute;width:0;height:0;overflow:hidden}
 .arabic{font-family:'Amiri',serif;direction:rtl}
-.gold-foil{background:var(--gold-foil);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s ease-in-out infinite}
-.gold-ink{background:var(--gold-ink);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 9s ease-in-out infinite}
+.gold-foil{background:var(--gold-foil);background-size:160% 100%;background-position:30% 50%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.gold-ink{background:var(--gold-ink);background-size:160% 100%;background-position:30% 50%;-webkit-background-clip:text;background-clip:text;color:transparent}
 @keyframes shine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 .linen{background-color:var(--emerald);background-image:var(--grain),var(--linen),radial-gradient(ellipse at 50% 28%,#21704f 0%,#134a37 55%,#0b3326 100%)}
 
@@ -36,7 +36,7 @@ img{display:block}
 .reveal{opacity:0;transform:perspective(900px) translateY(46px) rotateX(22deg) scale(.96);transform-origin:50% 100%;transition:opacity 1.1s ease,transform 1.3s cubic-bezier(.2,.75,.2,1)}
 .reveal.in{opacity:1;transform:none}
 .d1{transition-delay:.15s}.d2{transition-delay:.3s}
-[data-tilt]{transform-style:preserve-3d}
+/* tilted elements stay flat (one cached layer) — 3D-preserving children made phones re-render every frame */
 html:not(.lite) [data-tilt],html:not(.lite) [data-par]{will-change:transform}
 
 /* ============ fixed UI ============ */
